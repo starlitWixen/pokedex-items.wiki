@@ -4,4 +4,4 @@ Rare Candy can be used by Pokémon who can still evolve to significantly boost t
 
 # Obtaining
 ## Chest Loot
-- Rare Candy can be found in [Strongholds](https://minecraft.wiki/w/Stronghold).
+- Rare Candy can be found in Strongholds.
